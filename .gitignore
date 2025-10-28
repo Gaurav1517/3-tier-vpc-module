@@ -1,0 +1,74 @@
+# -------------------------------------------
+# Terraform Files
+# -------------------------------------------
+
+# Local Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform variable files containing sensitive data
+*.tfvars
+*.tfvars.json
+!example.tfvars          # keep sample variable file
+
+# Terraform plan files
+*.tfplan
+
+# Terraform lock files
+.terraform.lock.hcl
+
+# Local .terraform directories (plugins, modules, cache)
+.terraform/
+**/.terraform/*
+
+# Local override files (used for debugging/local customizations)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# -------------------------------------------
+# Environment Files & Credentials
+# -------------------------------------------
+
+# AWS credentials or environment files
+.env
+*.env
+aws_credentials
+aws_config
+
+# Ignore any local configuration files
+*.local
+*.bak
+*.backup
+
+# -------------------------------------------
+# OS and Editor Files
+# -------------------------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# -------------------------------------------
+# Terraform Output / Temp Files
+# -------------------------------------------
+tmp/
+terraform.rc
